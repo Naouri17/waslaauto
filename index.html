@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaslaAuto - Car Search</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lang-en">
+    <!-- Header will be loaded here -->
+    <div id="header-container"></div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-container">
+                <h1 class="search-title lang-en">Find Your Perfect Car</h1>
+                <h1 class="search-title lang-fr hidden">Trouvez Votre Voiture Idéale</h1>
+                <h1 class="search-title lang-ar hidden">ابحث عن سيارتك المثالية</h1>
+                <div class="search-box">
+                    <input type="text" class="search-input lang-en" placeholder="Search by car name, model, or brand...">
+                    <input type="text" class="search-input lang-fr hidden" placeholder="Rechercher par nom, modèle ou marque de voiture...">
+                    <input type="text" class="search-input lang-ar hidden" placeholder="ابحث باسم السيارة، الموديل، أو الماركة...">
+                    <button class="search-btn lang-en">Search</button>
+                    <button class="search-btn lang-fr hidden">Rechercher</button>
+                    <button class="search-btn lang-ar hidden">بحث</button>
+                </div>
+                <div class="filter-options">
+                    <div class="filter-group">
+                        <label class="filter-label lang-en" for="year">Year</label>
+                        <label class="filter-label lang-fr hidden" for="year">Année</label>
+                        <label class="filter-label lang-ar hidden" for="year">سنة</label>
+                        <select class="filter-select" id="year">
+                            <option value="" class="lang-en">Any Year</option>
+                            <option value="" class="lang-fr hidden">Toute année</option>
+                            <option value="" class="lang-ar hidden">أي سنة</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label lang-en" for="type">Car Type</label>
+                        <label class="filter-label lang-fr hidden" for="type">Type de voiture</label>
+                        <label class="filter-label lang-ar hidden" for="type">نوع السيارة</label>
+                        <select class="filter-select" id="type">
+                            <option value="" class="lang-en">Any Type</option>
+                            <option value="" class="lang-fr hidden">Tout type</option>
+                            <option value="" class="lang-ar hidden">أي نوع</option>
+                            <option value="sedan" class="lang-en">Sedan</option>
+                            <option value="sedan" class="lang-fr hidden">Berline</option>
+                            <option value="sedan" class="lang-ar hidden">سيدان</option>
+                            <option value="suv" class="lang-en">SUV</option>
+                            <option value="suv" class="lang-fr hidden">SUV</option>
+                            <option value="suv" class="lang-ar hidden">دفع رباعي</option>
+                            <option value="truck" class="lang-en">Truck</option>
+                            <option value="truck" class="lang-fr hidden">Camionnette</option>
+                            <option value="truck" class="lang-ar hidden">شاحنة</option>
+                            <option value="coupe" class="lang-en">Coupe</option>
+                            <option value="coupe" class="lang-fr hidden">Coupé</option>
+                            <option value="coupe" class="lang-ar hidden">كوبيه</option>
+                            <option value="convertible" class="lang-en">Convertible</option>
+                            <option value="convertible" class="lang-fr hidden">Cabriolet</option>
+                            <option value="convertible" class="lang-ar hidden">كابريوليه</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label lang-en" for="price">Price Range (DZD)</label>
+                        <label class="filter-label lang-fr hidden" for="price">Plage de prix (DZD)</label>
+                        <label class="filter-label lang-ar hidden" for="price">نطاق السعر (دينار)</label>
+                        <select class="filter-select" id="price">
+                            <option value="" class="lang-en">Any Price</option>
+                            <option value="" class="lang-fr hidden">Tout prix</option>
+                            <option value="" class="lang-ar hidden">أي سعر</option>
+                            <option value="0-3000000" class="lang-en">Up to 3,000,000 DZD</option>
+                            <option value="0-3000000" class="lang-fr hidden">Jusqu'à 3,000,000 DZD</option>
+                            <option value="0-3000000" class="lang-ar hidden">حتى 3,000,000 دينار</option>
+                            <option value="3000000-6000000" class="lang-en">3M - 6M DZD</option>
+                            <option value="3000000-6000000" class="lang-fr hidden">3M - 6M DZD</option>
+                            <option value="3000000-6000000" class="lang-ar hidden">6-3 مليون دينار</option>
+                            <option value="6000000-10000000" class="lang-en">6M - 10M DZD</option>
+                            <option value="6000000-10000000" class="lang-fr hidden">6M - 10M DZD</option>
+                            <option value="6000000-10000000" class="lang-ar hidden">10-6 مليون دينار</option>
+                            <option value="10000000+" class="lang-en">10M+ DZD</option>
+                            <option value="10000000+" class="lang-fr hidden">10M+ DZD</option>
+                            <option value="10000000+" class="lang-ar hidden">10+ مليون دينار</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+            <h2 class="section-title lang-en">Popular Cars in Algeria</h2>
+            <h2 class="section-title lang-fr hidden">Voitures Populaires en Algérie</h2>
+            <h2 class="section-title lang-ar hidden">السيارات الشعبية في الجزائر</h2>
+            <div class="results-grid">
+                <!-- Cars will be loaded dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be loaded here -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/load-components.js"></script>
+    <script src="js/car-data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

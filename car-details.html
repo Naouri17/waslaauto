@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaslaAuto - Car Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lang-en">
+    <!-- Header will be loaded here -->
+    <div id="header-container"></div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="car-details-section">
+            <div class="car-details-container">
+                <!-- Car Images and Seller Info -->
+                <div class="car-images">
+                    <!-- Car Image Slider -->
+                    <div class="car-slider">
+                        <div class="car-slider-main">
+                            <!-- Images will be loaded dynamically -->
+                        </div>
+                        <div class="car-slider-thumbs">
+                            <!-- Thumbnails will be loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Seller Information -->
+                    <div class="seller-info">
+                        <div class="seller-header">
+                            <img src="" alt="Seller" class="seller-avatar">
+                            <div>
+                                <div class="seller-name"></div>
+                                <div class="seller-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span class="lang-en">(4.5)</span>
+                                    <span class="lang-fr hidden">(4.5)</span>
+                                    <span class="lang-ar hidden">(4.5)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="seller-contacts">
+                            <button class="contact-btn phone-btn">
+                                <i class="fas fa-phone"></i>
+                                <span class="lang-en">Call</span>
+                                <span class="lang-fr hidden">Appeler</span>
+                                <span class="lang-ar hidden">اتصال</span>
+                            </button>
+                            <button class="contact-btn whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i>
+                                <span class="lang-en">WhatsApp</span>
+                                <span class="lang-fr hidden">WhatsApp</span>
+                                <span class="lang-ar hidden">واتساب</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car Information and Pricing -->
+                <div class="car-info">
+                    <h1 class="car-title">Loading...</h1>
+                    
+                    <!-- Car Specs Overview -->
+                    <div class="car-specs-overview">
+                        <!-- Specs will be loaded dynamically -->
+                    </div>
+
+                    <!-- Car Details -->
+                    <h3 class="lang-en">Car Details</h3>
+                    <h3 class="lang-fr hidden">Détails de la voiture</h3>
+                    <h3 class="lang-ar hidden">تفاصيل السيارة</h3>
+                    
+                    <div class="car-details-grid">
+                        <!-- Details will be loaded dynamically -->
+                    </div>
+
+                    <!-- Pricing Section -->
+                    <div class="pricing-section">
+                        <h3 class="lang-en">Pricing Breakdown</h3>
+                        <h3 class="lang-fr hidden">Détails du prix</h3>
+                        <h3 class="lang-ar hidden">تفاصيل التسعير</h3>
+                        
+                        <div class="price-row">
+                            <span class="price-label lang-en">Price at the destination port:</span>
+                            <span class="price-label lang-fr hidden">Prix au port de destination:</span>
+                            <span class="price-label lang-ar hidden">السعر في ميناء الوصول:</span>
+                            <span class="price-value">0</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="customs-fee lang-en">+ Customs fees:</span>
+                            <span class="customs-fee lang-fr hidden">+ Droits de douane:</span>
+                            <span class="customs-fee lang-ar hidden">+ الرسوم الجمركية:</span>
+                            <span class="price-value">0</span>
+                        </div>
+                        <div class="price-row price-total">
+                            <span class="lang-en">Total estimated price:</span>
+                            <span class="lang-fr hidden">Prix total estimé:</span>
+                            <span class="lang-ar hidden">السعر الإجمالي المقدر:</span>
+                            <span class="price-value total-price">0</span>
+                        </div>
+                        <div class="price-note lang-en">* Estimated price, may vary based on market conditions</div>
+                        <div class="price-note lang-fr hidden">* Prix estimé, peut varier selon les conditions du marché</div>
+                        <div class="price-note lang-ar hidden">* السعر مقدر، قد يختلف حسب ظروف السوق</div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-phone"></i>
+                            <span class="lang-en">Contact Seller</span>
+                            <span class="lang-fr hidden">Contacter le vendeur</span>
+                            <span class="lang-ar hidden">اتصل بالبائع</span>
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-heart"></i>
+                            <span class="lang-en">Save to Favorites</span>
+                            <span class="lang-fr hidden">Ajouter aux favoris</span>
+                            <span class="lang-ar hidden">حفظ في المفضلة</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be loaded here -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/load-components.js"></script>
+    <script src="js/car-data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

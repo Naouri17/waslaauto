@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Kada Ramdani",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80",
+      "rating": 4.5,
+      "phone": "+213 675 88 85 86",
+      "whatsapp": "+213 675 88 85 86",
+      "cars": [1]
+    },
+    {
+      "id": 2,
+      "name": "Aradj Ninou",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80",
+      "rating": 4.2,
+      "phone": "+213 696 03 59 03",
+      "whatsapp": "+213 696 03 59 03",
+      "cars": [2]
+    },
+    {
+      "id": 3,
+      "name": "Salim Naouri",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80",
+      "rating": 4.8,
+      "phone": "+213 791 37 91 91",
+      "whatsapp": "+213 791 37 91 91",
+      "cars": [3]
+    }
+  ]
+}

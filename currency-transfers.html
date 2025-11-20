@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaslaAuto - Currency Converter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lang-en">
+    <!-- Header will be loaded here -->
+    <div id="header-container"></div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="search-section">
+            <div class="search-container">
+                <h1 class="search-title lang-en">Currency Converter</h1>
+                <h1 class="search-title lang-fr hidden">Convertisseur de Devises</h1>
+                <h1 class="search-title lang-ar hidden">محول العملات</h1>
+                
+                <p class="hero-subtitle lang-en">Convert between currencies with live exchange rates</p>
+                <p class="hero-subtitle lang-fr hidden">Convertir entre devises avec des taux de change en direct</p>
+                <p class="hero-subtitle lang-ar hidden">تحويل بين العملات بأسعار صرف مباشرة</p>
+            </div>
+        </section>
+
+        <!-- Currency Converter Section -->
+        <section class="results-section">
+            <!-- Input Section -->
+            <div class="converter-input-section">
+                <div class="converter-card">
+                    <div class="input-group">
+                        <div class="amount-input-wrapper">
+                            <input type="number" id="amount" class="amount-input" value="1000" min="1" step="any" placeholder="Enter amount">
+                        </div>
+                        <div class="currency-select-wrapper">
+                            <select id="from-currency" class="currency-select">
+                                <option value="DZD">🇩🇿 DZD - Algerian Dinar</option>
+                                <option value="USD">🇺🇸 USD - US Dollar</option>
+                                <option value="EUR">🇪🇺 EUR - Euro</option>
+                                <option value="CNY">🇨🇳 CNY - Chinese Yuan</option>
+                            </select>
+                            <div class="select-arrow">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Currency Cards Grid -->
+            <div class="currency-cards-grid" id="currency-cards">
+                <!-- Cards will be populated by JavaScript -->
+            </div>
+
+            <!-- Exchange Rates Table -->
+            <div class="exchange-rates">
+                <div class="rates-header">
+                    <h2 class="rates-title lang-en">Current Exchange Rates</h2>
+                    <h2 class="rates-title lang-fr hidden">Taux de Change Actuels</h2>
+                    <h2 class="rates-title lang-ar hidden">أسعار الصرف الحالية</h2>
+                    <div class="last-updated lang-en" id="last-updated">Updated: -</div>
+                    <div class="last-updated lang-fr hidden" id="last-updated-fr">Mis à jour: -</div>
+                    <div class="last-updated lang-ar hidden" id="last-updated-ar">تم التحديث: -</div>
+                </div>
+                
+                <div class="rates-table-container">
+                    <table class="rates-table">
+                        <thead>
+                            <tr>
+                                <th class="lang-en">Currency</th>
+                                <th class="lang-fr hidden">Devise</th>
+                                <th class="lang-ar hidden">العملة</th>
+                                <th class="lang-en">Buy Rate</th>
+                                <th class="lang-fr hidden">Taux d'Achat</th>
+                                <th class="lang-ar hidden">سعر الشراء</th>
+                                <th class="lang-en">Sell Rate</th>
+                                <th class="lang-fr hidden">Taux de Vente</th>
+                                <th class="lang-ar hidden">سعر البيع</th>
+                            </tr>
+                        </thead>
+                        <tbody id="rates-table-body">
+                            <!-- Rates populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be loaded here -->
+    <div id="footer-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/load-components.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/currency-converter.js"></script>
+</body>
+</html>

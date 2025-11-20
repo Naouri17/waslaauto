@@ -1,0 +1,46 @@
+{
+  "lastUpdated": "2025-10-31",
+  "baseCurrency": "DZD",
+  "rates": [
+    {
+      "code": "DZD",
+      "name": "Algerian Dinar",
+      "symbol": "د.ج",
+      "flag": "🇩🇿",
+      "buyRate": 1,
+      "sellRate": 1
+    },
+    {
+      "code": "USD",
+      "name": "US Dollar",
+      "symbol": "$",
+      "flag": "🇺🇸",
+      "buyRate": 240.0,
+      "sellRate": 245.0
+    },
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "symbol": "€",
+      "flag": "🇪🇺",
+      "buyRate": 268.0,
+      "sellRate": 263.0
+    },
+    {
+      "code": "CNY",
+      "name": "Chinese Yuan",
+      "symbol": "¥",
+      "flag": "🇨🇳",
+      "buyRate": 34.0,
+      "sellRate": 35.0
+    },
+    {
+      "code": "GBP",
+      "name": "British Pound",
+      "symbol": "£",
+      "flag": "🇬🇧",
+      "buyRate": 300.0,
+      "sellRate": 305.0
+    }
+  ]
+}
